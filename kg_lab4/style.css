@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.basket {
+    width: 61px;
+    height: 43px;
+    background-image: url("basket.png");
+    background-position: 0 0;
+    margin: 50px auto;
+}
+
+.basket.empty {
+    background-image: url("basket.png");
+    background-position: 0 0;
+}
+
+.basket.red {
+    background-image: url("basket.png");
+    background-position: -71px 0;
+}
+
+.basket.green {
+    background-image: url("basket.png");
+    background-position: -142px 0;
+}
+
+.basket.orange {
+    background-image: url("basket.png");
+    background-position: -213px 0;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+        
+button {
+    background-color: aquamarine;
+    padding: 10px 20px;
+    cursor: pointer;
+}

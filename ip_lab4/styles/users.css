@@ -1,0 +1,57 @@
+.users-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    
+}
+.users-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.users-table {
+    width: 100%;
+    font-size: 18px;
+    background: #7b8aff;
+    border-collapse: collapse;
+}
+.users-table thead tr {
+    background: #2b3058;
+    color: white;
+}
+.users-table th {
+    padding: 10px;
+}
+.users-table td {
+    padding: 10px;
+}
+.users-table tbody tr {
+    border-bottom: 1px solid #000000;
+}
+.role-admin {
+    color: green;
+}
+.role-user {
+    color: rgb(255, 255, 255);
+}
+.actions {
+    padding: 10px;
+}
+.action-link {
+    margin-right: 10px;
+    text-decoration: none;
+}
+.action-make-admin {
+    color: green;
+}
+.action-delete {
+    color: rgb(183, 0, 0);
+}
+.action-remove-admin {
+    color: orange;
+}
+.action-make-admin:hover {
+    color: rgb(0, 161, 0);
+}
+.action-delete:hover {
+    color: rgb(226, 3, 3);
+}
